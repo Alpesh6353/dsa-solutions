@@ -8,8 +8,6 @@ class Solution {
         while(i<j){
             if(nums[i]+nums[j]==k){
                 count++;
-                nums[i]=0;
-                nums[j]=0;
                 i++;
                 j--;
             }
