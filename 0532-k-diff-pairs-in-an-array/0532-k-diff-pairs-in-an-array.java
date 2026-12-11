@@ -12,12 +12,10 @@ class Solution {
                 else if(diff>k) i++;
                 else {
                     cnt++;
-                    
-                    while(i<n-1 && nums[i] == nums[i+1]) i++;
-                    while(j<n-1 && nums[j] == nums[j+1]) j++;
-
-                    i++;
-                    j++;
+                    int left = nums[i];
+                    int right = nums[j];
+                    while(i<n-1 && nums[i] == left) i++;
+                    while(j<n-1 && nums[j] == right) j++;
                 }
             }
             else j++;
