@@ -98,6 +98,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2574-left-and-right-sum-differences](https://github.com/Alpesh6353/dsa-solutions/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2614-prime-in-diagonal](https://github.com/Alpesh6353/dsa-solutions/tree/main/2614-prime-in-diagonal/) | Easy |
 | [2951-find-the-peaks](https://github.com/Alpesh6353/dsa-solutions/tree/main/2951-find-the-peaks/) | Easy |
+| [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Alpesh6353/dsa-solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Alpesh6353/dsa-solutions/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Alpesh6353/dsa-solutions/tree/main/3159-find-occurrences-of-an-element-in-an-array/) | Medium |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Alpesh6353/dsa-solutions/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
@@ -228,6 +229,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2154-keep-multiplying-found-values-by-two](https://github.com/Alpesh6353/dsa-solutions/tree/main/2154-keep-multiplying-found-values-by-two/) | Easy |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/Alpesh6353/dsa-solutions/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 | [2540-minimum-common-value](https://github.com/Alpesh6353/dsa-solutions/tree/main/2540-minimum-common-value/) | Easy |
+| [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Alpesh6353/dsa-solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/Alpesh6353/dsa-solutions/tree/main/3159-find-occurrences-of-an-element-in-an-array/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Alpesh6353/dsa-solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/Alpesh6353/dsa-solutions/tree/main/3731-find-missing-elements/) | Easy |
@@ -549,4 +551,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0643-maximum-average-subarray-i](https://github.com/Alpesh6353/dsa-solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Alpesh6353/dsa-solutions/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Alpesh6353/dsa-solutions/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Alpesh6353/dsa-solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 <!---LeetCode Topics End-->
