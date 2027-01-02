@@ -306,6 +306,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0647-palindromic-substrings](https://github.com/Alpesh6353/dsa-solutions/tree/main/0647-palindromic-substrings/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/Alpesh6353/dsa-solutions/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/Alpesh6353/dsa-solutions/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [0784-letter-case-permutation](https://github.com/Alpesh6353/dsa-solutions/tree/main/0784-letter-case-permutation/) | Medium |
 | [0796-rotate-string](https://github.com/Alpesh6353/dsa-solutions/tree/main/0796-rotate-string/) | Easy |
 | [0824-goat-latin](https://github.com/Alpesh6353/dsa-solutions/tree/main/0824-goat-latin/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Alpesh6353/dsa-solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
@@ -424,6 +425,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/Alpesh6353/dsa-solutions/tree/main/0191-number-of-1-bits/) | Easy |
 | [0342-power-of-four](https://github.com/Alpesh6353/dsa-solutions/tree/main/0342-power-of-four/) | Easy |
+| [0784-letter-case-permutation](https://github.com/Alpesh6353/dsa-solutions/tree/main/0784-letter-case-permutation/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Alpesh6353/dsa-solutions/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
@@ -571,4 +573,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Alpesh6353/dsa-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0046-permutations](https://github.com/Alpesh6353/dsa-solutions/tree/main/0046-permutations/) | Medium |
+| [0784-letter-case-permutation](https://github.com/Alpesh6353/dsa-solutions/tree/main/0784-letter-case-permutation/) | Medium |
 <!---LeetCode Topics End-->
