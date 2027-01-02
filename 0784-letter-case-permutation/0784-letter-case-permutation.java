@@ -1,18 +1,20 @@
 class Solution {
-    public void letter(List<String> ans,String s,String temp,int i){
+    public void letter(List<String> ans,String s,StringBuilder sb,int i){
         if(i==s.length()){
-            if(!(ans.contains(temp))) ans.add(temp);
+            String updated2 = sb.toString();
+           if(!ans.contains(updated2)) ans.add(updated2);
             return;
         }
-
-        if(s.charAt(i) >= '0' && s.charAt(i) < '9' ) letter(ans,s,temp + s.charAt(i),i+1);
-        else letter(ans,s,temp + Character.toLowerCase(s.charAt(i)),i+1);
-        if(s.charAt(i) >= '0' && s.charAt(i) < '9' ) letter(ans,s,temp + s.charAt(i),i+1);
-        else letter(ans,s,temp + Character.toUpperCase(s.charAt(i)),i+1);
+        if(s.charAt(i) >= '0' && s.charAt(i) < '9' ) letter(ans,s,sb,i+1);
+        sb.setCharAt(i,Character.toLowerCase(s.charAt(i))); 
+        letter(ans,s,sb,i+1);
+        sb.setCharAt(i,Character.toUpperCase(s.charAt(i)));
+        letter(ans,s,sb,i+1);
     }
     public List<String> letterCasePermutation(String s) {
         List<String> ans = new ArrayList<>();
-        letter(ans,s,"",0);
+        StringBuilder sb = new StringBuilder(s);
+        letter(ans,s,sb,0);
         return ans;
     }
 }
